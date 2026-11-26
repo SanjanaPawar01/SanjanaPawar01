@@ -1,15 +1,15 @@
 
 <h1 align="center">Hi 👋, I'm Sanjana Pawar</h1>
 
-<h3 align="center">Data Analyst | Python | SQL | Excel | Power BI</h3>
+<h3 align="center">Aspiring Data Analyst | Python | SQL | Excel | Power BI</h3>
 
 ---
 
 ### 👩‍💻 About Me
 
-- 🎓 Data Analyst passionate about working with data.
+- 🎓 Aspiring Data Analyst passionate about working with data.
 - 📊 Interested in Data Analysis, Data Visualization and Business Intelligence.
-- 🐍 Learning Python, SQL, Excel and Power BI.
+- 🐍 Working with Python, SQL, Excel and Power BI.
 - 🔍 Enjoy exploring datasets, cleaning data and finding meaningful insights.
 - 🚀 Building practical projects to improve my analytical skills.
 
@@ -24,6 +24,7 @@
 ### 📂 My Projects
 
 **1. Loan Risk Analysis**
+
 - Analyzed loan data to understand borrower risk.
 - Performed data cleaning and exploratory data analysis.
 - Identified patterns and insights from loan information.
