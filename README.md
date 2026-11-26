@@ -1,39 +1,51 @@
-# Hi 👋, I'm Sanjana Pawar
 
-### Aspiring Data Analyst | Python | SQL | Power BI | Excel
-I'm a B.Sc. Information Technology graduate passionate about data analytics, business intelligence, and transforming raw data into meaningful insights.
+<h1 align="center">Hi 👋, I'm Sanjana Pawar</h1>
 
-- 🔭 Working on Data Analytics and Business Intelligence projects
-- 🌱 Learning advanced SQL, Python, and Power BI
-- 📊 Interested in data visualization, ETL, and business analytics
-- 💡 Building projects to solve real-world business problems
+<h3 align="center">Aspiring Data Analyst | Python | SQL | Excel | Power BI</h3>
+
 ---
+
+### 👩‍💻 About Me
+
+- 🎓 Data Analyst passionate about working with data.
+- 📊 Interested in Data Analysis, Data Visualization and Business Intelligence.
+- 🐍 Learning Python, SQL, Excel and Power BI.
+- 🔍 Enjoy exploring datasets, cleaning data and finding meaningful insights.
+- 🚀 Building practical projects to improve my analytical skills.
+
 ### 🛠️ Technical Skills
 
-**Programming:** Python, SQL
+- **Programming:** Python
+- **Database:** SQL, MySQL
+- **Data Analysis:** Pandas, NumPy
+- **Visualization:** Power BI, Matplotlib, Seaborn
+- **Tools:** Microsoft Excel, Jupyter Notebook, Git, GitHub
 
-**Data Analysis:** Pandas, NumPy, Excel
+### 📂 My Projects
 
-**Visualization:** Power BI, Tableau, Matplotlib, Seaborn
+**1. Loan Risk Analysis**
+- Analyzed loan data to understand borrower risk.
+- Performed data cleaning and exploratory data analysis.
+- Identified patterns and insights from loan information.
 
-**Database:** MySQL, SQLite
+🔗 [View Project](https://github.com/SanjanaPawar01/Loan-Risk-Analysis)
 
-**Other:** Streamlit, ETL, Data Cleaning, EDA
+### 📈 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SanjanaPawar01&show_icons=true&theme=default)
+
+### 🤝 Connect With Me
+
+<p align="left">
+<a href="https://www.linkedin.com/in/sanjanapawar01/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:pawar.sanjana1022@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
+</p>
 
 ---
-### 📌 Featured Projects
 
-📊 **Sales Analytics Dashboard**
-- Python, Pandas, Streamlit
-- Data cleaning, sales analysis, and interactive visualizations
-  
-💰 **Loan Risk Analytics Dashboard**
-- Tableau, Advanced Excel
-- Borrower analysis, credit risk, and default trends
-  
-🎬 **Netflix Data Cleaning**
-- Python, Pandas
-- Data cleaning and preprocessing
-  
-🛒 **Superstore Dashboard**
-- Data visualization and business insights
+⭐ Thanks for visiting my profile!
